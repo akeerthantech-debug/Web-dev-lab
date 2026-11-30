@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox vs Grid</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f1f5f9;
+        }
+
+        /* Flexbox Navigation */
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: navy;
+            color: white;
+            padding: 20px;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* CSS Grid Layout */
+
+        .layout {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .content, .sidebar {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .layout {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>My Portfolio</h2>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Projects</a>
+    </nav>
+</header>
+
+<main class="layout">
+
+    <section class="content">
+        <h2>Main Content</h2>
+        <p>
+            This section uses CSS Grid.
+            It contains the main portfolio information.
+        </p>
+    </section>
+
+    <aside class="sidebar">
+        <h2>Sidebar</h2>
+        <p>
+            Skills:
+            HTML, CSS and JavaScript.
+        </p>
+    </aside>
+
+</main>
+
+<footer>
+    <p>Copyright 2026 My Portfolio</p>
+</footer>
+
+</body>
+</html>

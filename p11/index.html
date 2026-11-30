@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Newspaper Layout</title>
+
+    <style>
+        body {
+            font-family: Georgia;
+            margin: 0;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        article {
+            background: white;
+            padding: 20px;
+            border: 1px solid #ddd;
+        }
+
+        .main-news {
+            background: #e3f2fd;
+        }
+
+        h2 {
+            color: #222;
+        }
+
+        @media(max-width: 700px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>THE DAILY NEWS</h1>
+    <p>Today's Latest News</p>
+</header>
+
+<main class="container">
+
+    <article class="main-news">
+        <h2>Main Headlines</h2>
+        <p>
+            Technology is changing the world.
+            New developments are helping people
+            in education and communication.
+        </p>
+    </article>
+
+    <article>
+        <h2>Sports News</h2>
+        <p>
+            Latest sports updates and
+            tournament information.
+        </p>
+    </article>
+
+    <article>
+        <h2>Technology News</h2>
+        <p>
+            New inventions and technology
+            updates from around the world.
+        </p>
+    </article>
+
+</main>
+
+</body>
+</html>

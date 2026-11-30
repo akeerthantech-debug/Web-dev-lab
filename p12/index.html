@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Projects Grid</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f1f5f9;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .project {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+        }
+
+        .project h2 {
+            color: navy;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>My Projects</h1>
+
+<div class="grid">
+
+    <div class="project">
+        <h2>Project 1</h2>
+        <p>Portfolio Website</p>
+    </div>
+
+    <div class="project">
+        <h2>Project 2</h2>
+        <p>Calculator</p>
+    </div>
+
+    <div class="project">
+        <h2>Project 3</h2>
+        <p>Weather App</p>
+    </div>
+
+    <div class="project">
+        <h2>Project 4</h2>
+        <p>Blog Website</p>
+    </div>
+
+    <div class="project">
+        <h2>Project 5</h2>
+        <p>Landing Page</p>
+    </div>
+
+    <div class="project">
+        <h2>Project 6</h2>
+        <p>Student Portal</p>
+    </div>
+
+</div>
+
+</body>
+</html>
